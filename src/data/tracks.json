@@ -1,0 +1,16 @@
+[
+    {
+        "id": "monza",
+        "name": "Monza",
+        "lengthKm": 5.793,
+        "laps": 53,
+        "mapFile": "track_monza"
+    },
+    {
+        "id": "spa",
+        "name": "Spa-Francorchamps",
+        "lengthKm": 7.004,
+        "laps": 44,
+        "mapFile": "track_spa"
+    }
+]

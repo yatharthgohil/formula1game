@@ -1,0 +1,24 @@
+[
+    {
+        "id": "verstappen",
+        "name": "Max Verstappen",
+        "team": "Red Bull Racing",
+        "color": "#1E41FF",
+        "stats": {
+            "pace": 0.98,
+            "consistency": 0.95,
+            "wetSkill": 0.98
+        }
+    },
+    {
+        "id": "hamilton",
+        "name": "Lewis Hamilton",
+        "team": "Mercedes",
+        "color": "#00D2BE",
+        "stats": {
+            "pace": 0.95,
+            "consistency": 0.94,
+            "wetSkill": 0.96
+        }
+    }
+]
